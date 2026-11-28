@@ -1,0 +1,19 @@
+The line I type into AI more than any other:
+
+"Tell me your plan before you build anything."
+
+When I skip it, I get something fast and confidently wrong. A chart on the wrong measure. A calc that ignores the filter I forgot to mention. Then twenty minutes untangling it.
+
+When I ask for the plan first, the AI tells me what it thinks I meant. That's where the mistakes show up, while they're still cheap: one sentence to fix, not a rebuild.
+
+I read the plan for three things:
+
+1. Which fields will it use?
+2. What's it assuming that I didn't say?
+3. How will it know it's done?
+
+If I can't answer number 3 myself, that's on me, not the AI. (Guilty. More than once.)
+
+Works the same in Claude, Copilot or ChatGPT. Try it on the next thing you ask for: what's the first thing the plan catches?
+
+#Tableau #DataViz #AI #DataFam
